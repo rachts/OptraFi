@@ -39,7 +39,7 @@ Getting started with OptraFi is instantaneous.
 ### 1. Clone & Install
 Ensure you have Node.js and a package manager (npm/pnpm/yarn) installed.
 ```bash
-git clone https://github.com/yourusername/optrafi.git
+git clone https://github.com/rachts/optrafi.git
 cd optrafi
 npm install
 ```

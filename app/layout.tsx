@@ -8,10 +8,10 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'OptraFInance - AI Investment Advisor',
-  description: 'AI-powered investment advisor with Web3 wallet integration. Generate personalized investment recommendations based on your financial profile.',
-  generator: 'v0.app',
-  keywords: ['investment', 'advisor', 'AI', 'Web3', 'MetaMask', 'financial planning', 'crypto'],
+  title: 'OptraFi - AI-Powered Personal Finance Vault',
+  description: 'A stealthy, minimalist, AI-powered personal finance vault. Track expenses, get investment suggestions, and plan purchases intelligently.',
+  generator: 'Next.js',
+  keywords: ['personal finance', 'AI', 'investment', 'expense tracker', 'budgeting', 'financial planning'],
   viewport: {
     width: 'device-width',
     initialScale: 1,
@@ -19,21 +19,8 @@ export const metadata: Metadata = {
     userScalable: true,
   },
   icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
+    icon: '/optrafi-logo.png',
+    apple: '/optrafi-logo.png',
   },
 }
 
