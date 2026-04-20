@@ -19,6 +19,7 @@ const MIN_API_CALL_INTERVAL = 60000; // Minimum 60 seconds between API calls
  */
 export async function fetchCryptoPricesServer(): Promise<CryptoPrice[]> {
   try {
+    console.log("[BUILD DEBUG] fetchCryptoPricesServer called");
     const now = Date.now();
     
     // Check if we should throttle API calls
@@ -229,7 +230,9 @@ export async function fetchAllMarketDataServer(): Promise<MarketConditions> {
   }
 
   try {
-    console.log('[v0] Fetching fresh market data from server...');
+    console.log('[BUILD DEBUG] Fetching fresh market data from server...');
+    console.log(`[BUILD DEBUG] NEXT_PHASE: ${process.env.NEXT_PHASE}`);
+    
     const [cryptoPrices, stockIndex, mutualFunds] = await Promise.all([
       fetchCryptoPricesServer(),
       fetchStockMarketIndexServer(),

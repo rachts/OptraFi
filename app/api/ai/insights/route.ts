@@ -4,6 +4,9 @@ import { getSession } from "@/lib/auth";
 import connectToDatabase from "@/lib/mongodb";
 import Transaction from "@/models/Transaction";
 
+export const dynamic = "force-dynamic";
+
+
 const client = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
