@@ -1,5 +1,8 @@
 import { NextResponse } from "next/server";
 import connectToDatabase from "@/lib/mongodb";
+
+export const dynamic = "force-dynamic";
+
 import User from "@/models/User";
 import { getSession } from "@/lib/auth";
 

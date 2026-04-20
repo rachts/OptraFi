@@ -1,6 +1,9 @@
 import { NextResponse } from "next/server";
 import bcrypt from "bcryptjs";
 import connectToDatabase from "@/lib/mongodb";
+
+export const dynamic = "force-dynamic";
+
 import User from "@/models/User";
 import { setSession } from "@/lib/auth";
 
