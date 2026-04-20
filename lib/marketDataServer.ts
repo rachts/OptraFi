@@ -161,7 +161,7 @@ export async function fetchMutualFundDataServer(): Promise<MutualFund[]> {
 /**
  * Analyze market conditions and generate sentiment
  */
-export function analyzeMarketSentimentServer(conditions: Partial<MarketConditions>): MarketSentiment {
+export async function analyzeMarketSentimentServer(conditions: Partial<MarketConditions>): Promise<MarketSentiment> {
   const cryptoPrices = conditions.cryptoPrices || [];
   const stockIndex = conditions.stockIndex || [];
 
@@ -236,7 +236,7 @@ export async function fetchAllMarketDataServer(): Promise<MarketConditions> {
       fetchMutualFundDataServer(),
     ]);
 
-    const sentiment = analyzeMarketSentimentServer({ cryptoPrices, stockIndex, mutualFunds });
+    const sentiment = await analyzeMarketSentimentServer({ cryptoPrices, stockIndex, mutualFunds });
 
     cachedData = {
       cryptoPrices,
